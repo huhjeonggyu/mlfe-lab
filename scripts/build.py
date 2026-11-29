@@ -115,7 +115,9 @@ def home():
 <section class="container people-callout"><div><p class="eyebrow">OUR PEOPLE</p><h2>Meet the MLFE Lab.</h2><p>Researchers in financial mathematics and machine learning.</p></div><a class="button" href="people.html">Meet our team ↗</a></section>'''
     write('index','Home',body)
 def program_lines(p):
-    notes = (f'<small class="program-note">{e(note)}</small>' for note in p.get("program_notes", []))
+    notes = [f'<small class="program-note">{e(note)}</small>' for note in p.get("program_notes", [])]
+    if term := p.get("incoming_term"):
+        notes.append(f'<small class="program-note incoming-term">Incoming in {e(term)}</small>')
     return "<br>".join([e(p["program"]), *notes])
 
 def person_card(p):
