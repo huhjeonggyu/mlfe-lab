@@ -114,9 +114,12 @@ def home():
 <section class="news-section"><div class="container"><div class="section-title"><div><p class="eyebrow">FROM THE LAB</p><h2>Latest news</h2></div><a class="text-link" href="news.html">All news ↗</a></div><div class="news-grid">{''.join(news_card(n) for n in news[:3])}</div></div></section>
 <section class="container people-callout"><div><p class="eyebrow">OUR PEOPLE</p><h2>Meet the MLFE Lab.</h2><p>Researchers in financial mathematics and machine learning.</p></div><a class="button" href="people.html">Meet our team ↗</a></section>'''
     write('index','Home',body)
+def program_lines(p):
+    return "<br>".join(e(line) for line in [p["program"], *p.get("program_notes", [])])
+
 def person_card(p):
     pic=image(p['image'],p['name']) if p['image'] else '<div class="portrait-initial">'+e(''.join(w[0] for w in p['name'].split()[:2]))+'</div>'
-    return f'<article class="person-card"><a class="portrait" href="{route_person(p)}">{pic}</a><div class="person-summary"><h3><a href="{route_person(p)}">{e(p["name"])}</a></h3><p class="person-program">{e(p["program"])}</p>'+(''.join('<span class="role">'+e(r)+'</span>' for r in p['roles']))+'</div></article>'
+    return f'<article class="person-card"><a class="portrait" href="{route_person(p)}">{pic}</a><div class="person-summary"><h3><a href="{route_person(p)}">{e(p["name"])}</a></h3><p class="person-program">{program_lines(p)}</p>'+(''.join('<span class="role">'+e(r)+'</span>' for r in p['roles']))+'</div></article>'
 def build_people():
     body=page_top('THE LAB','People','The people behind our research.')
     faculty_label='Faculty & postdoc' if any(p['group']=='Postdoctoral Researcher' for p in people) else 'Faculty'
@@ -137,7 +140,7 @@ def build_profiles():
         name=p['name']; slug='jeonggyu-huh' if p['id']=='jeonggyu-huh' else 'person-'+p['id']
         pic=image(p['image'],name,loading='eager') if p['image'] else '<div class="portrait-initial">'+e(''.join(w[0] for w in name.split()[:2]))+'</div>'
         profile_class="profile profile-pi" if p["id"]=="jeonggyu-huh" else "profile profile-member"
-        identity=f'<p class="eyebrow">{e(p["group"])}</p><h1>{e(name)}</h1><p>{e(p["program"])}</p>'+''.join('<p class="role">'+e(r)+'</p>' for r in p['roles'])
+        identity=f'<p class="eyebrow">{e(p["group"])}</p><h1>{e(name)}</h1><p>{program_lines(p)}</p>'+''.join('<p class="role">'+e(r)+'</p>' for r in p['roles'])
         portrait=f'<div class="profile-photo">{pic}</div>'
         profile_header='<div class="profile-header">'+portrait+'<div class="profile-identity">'+identity+'</div></div>' if p['id']=='jeonggyu-huh' else portrait+identity
         body=f'<div class="container {profile_class}"><aside class="profile-aside">'+profile_header
