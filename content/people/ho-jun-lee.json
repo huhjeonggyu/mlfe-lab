@@ -3,10 +3,13 @@
   "name": "Ho-Jun Lee",
   "name_ko": "이호준",
   "group": "Graduate Students",
-  "program": "Master's student (1)",
+  "program": "Master's student (0)",
   "order": 10,
   "image": "assets/images/5ab69d84acd7d7d5.png",
-  "roles": [],
+  "roles": [
+    "Combined B.S./M.S. program",
+    "Incoming in Spring 2027"
+  ],
   "source": "https://sites.google.com/view/jeonggyuhuh/people",
   "sections": [
     [

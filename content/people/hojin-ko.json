@@ -3,10 +3,13 @@
   "name": "Hojin Ko",
   "name_ko": "고호진",
   "group": "Graduate Students",
-  "program": "Master's student (1)",
+  "program": "Master's student (0)",
   "order": 9,
   "image": "assets/images/f0916d506d5aee1a.jpg",
-  "roles": [],
+  "roles": [
+    "Combined B.S./M.S. program",
+    "Incoming in Spring 2027"
+  ],
   "source": "https://sites.google.com/view/jeonggyuhuh/people",
   "sections": [
     [
