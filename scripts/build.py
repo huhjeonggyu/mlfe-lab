@@ -115,7 +115,8 @@ def home():
 <section class="container people-callout"><div><p class="eyebrow">OUR PEOPLE</p><h2>Meet the MLFE Lab.</h2><p>Researchers in financial mathematics and machine learning.</p></div><a class="button" href="people.html">Meet our team ↗</a></section>'''
     write('index','Home',body)
 def program_lines(p):
-    return "<br>".join(e(line) for line in [p["program"], *p.get("program_notes", [])])
+    notes = (f'<small class="program-note">{e(note)}</small>' for note in p.get("program_notes", []))
+    return "<br>".join([e(p["program"]), *notes])
 
 def person_card(p):
     pic=image(p['image'],p['name']) if p['image'] else '<div class="portrait-initial">'+e(''.join(w[0] for w in p['name'].split()[:2]))+'</div>'
