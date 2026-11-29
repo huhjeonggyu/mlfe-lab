@@ -7,8 +7,6 @@
   "order": 10.5,
   "image": "assets/images/kim-tae-gyun.png",
   "roles": [],
-  "program_notes": [
-    "Incoming in 2027"
-  ],
+  "incoming_term": "2027",
   "sections": []
 }
