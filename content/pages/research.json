@@ -25,7 +25,7 @@
       },
       {
         "type": "paragraph",
-        "html": "A learned or candidate policy is a starting point for refining the decision at a given time and state. In our current pathwise approach, we simulate trajectories and differentiate the relevant path functional. The resulting information enters a local control problem: maximize the appropriate Hamiltonian over admissible controls."
+        "html": "<strong>Critic-Free One-Step Policy Improvement via BPTT-Based Adjoints</strong>. In PG-DPO and BG-DPO, we simulate the current policy over the remaining horizon and backpropagate through the dynamics to obtain the derivatives needed for action selection, without fitting a separate critic. At each state, we refine only the current action while holding the continuation policy fixed."
       },
       {
         "type": "html",
@@ -48,7 +48,7 @@
       },
       {
         "type": "html",
-        "html": "<div class=\"derivative-routes\"><div class=\"derivative-route\"><p class=\"route-label\">OL-BPTT · Open-loop differentiation</p><strong class=\"route-title\">Adjoint information → PMP recovery</strong><p>We use open-loop backpropagation through time to estimate the adjoint quantities associated with the control problem’s BSDE. The recovered adjoint quantities enter a Pontryagin maximum principle (PMP) Hamiltonian for local control recovery.</p></div><div class=\"derivative-route\"><p class=\"route-label\">CL-BPTT · Closed-loop differentiation</p><strong class=\"route-title\">Value derivatives → HJB recovery</strong><p>With policy parameters held fixed, we differentiate and average rollouts while retaining the state-to-policy feedback dependence. This estimates local derivatives of the candidate policy's value, which enter a Hamilton–Jacobi–Bellman (HJB) Hamiltonian for local control recovery.</p></div></div>"
+        "html": "<div class=\"derivative-routes\"><div class=\"derivative-route\"><p class=\"route-label\">OL-BPTT · Open-loop differentiation</p><strong class=\"route-title\">Adjoint information → PMP recovery</strong><p>PG-DPO uses open-loop backpropagation through time to estimate the adjoint quantities associated with the control problem’s BSDE. The recovered adjoint quantities enter a Pontryagin maximum principle (PMP) Hamiltonian for local control recovery.</p></div><div class=\"derivative-route\"><p class=\"route-label\">CL-BPTT · Closed-loop differentiation</p><strong class=\"route-title\">Value derivatives → HJB recovery</strong><p>With policy parameters held fixed, BG-DPO differentiates and averages rollouts while retaining the state-to-policy feedback dependence. This estimates local derivatives of the candidate policy's value, which enter a Hamilton–Jacobi–Bellman (HJB) Hamiltonian for local control recovery.</p></div></div>"
       },
       {
         "type": "paragraph",
