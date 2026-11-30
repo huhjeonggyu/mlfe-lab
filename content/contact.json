@@ -4,6 +4,19 @@
       {
         "type": "heading",
         "level": 2,
+        "text": "International applicants",
+        "html": "International applicants"
+      },
+      {
+        "type": "paragraph",
+        "text": "While our lab is getting established, we have limited administrative capacity and cannot currently accept international students.",
+        "html": "While our lab is getting established, we have limited administrative capacity and cannot currently accept international students."
+      }
+    ],
+    [
+      {
+        "type": "heading",
+        "level": 2,
         "text": "Research careers",
         "html": "Research careers"
       },
