@@ -133,8 +133,11 @@ def build_people():
         grid_class="people-grid" if group=="Principal Investigator" else "people-grid people-grid-compact"
         body+=f'<section class="people-section" id="{anchor}"><div class="section-title"><h2>{label}</h2><span class="count">{len(pp):02d}</span></div><div class="{grid_class}">'+''.join(person_card(p) for p in pp)+'</div></section>'
     body+='<section class="people-section" id="alumni"><div class="section-title"><h2>Alumni</h2></div><div class="alumni-list">'
-    for p in people:
-        if p['group']=='Alumni': body+=f'<div class="alumni-row"><h3 lang="ko">{e(p["name"])}</h3><span>{e(p["program"])}</span><time>{p.get("graduated","")}</time><span>{e(p.get("placement",""))}</span></div>'
+    alumni = [p for p in people if p['group'] == 'Alumni' or p.get('alumni_program')]
+    for p in sorted(alumni, key=lambda p: p.get('alumni_order', p['order'])):
+        name = p.get('name_ko') or p['name']
+        degree = p.get('alumni_program', p['program'])
+        body+=f'<div class="alumni-row"><h3 lang="ko">{e(name)}</h3><span>{e(degree)}</span><time>{p.get("graduated","")}</time><span>{e(p.get("placement",""))}</span></div>'
     body+='</div></section><div class="contact-strip"><h2>Interested in joining us?</h2><a class="text-link" href="contact.html">Contact & research careers ↗</a></div></div>'
     write('people','People',body)
 def build_profiles():

@@ -1,14 +1,17 @@
 {
   "id": "lee-sanghyun",
-  "name": "이상현",
-  "name_ko": "",
-  "group": "Alumni",
-  "program": "Master",
+  "name": "Sang-Hyun Lee",
+  "name_ko": "이상현",
+  "group": "Graduate Students",
+  "program": "PhD student (0)",
   "graduated": "2026-02",
   "placement": "FN Pricing",
-  "order": 35,
-  "image": "",
+  "order": 11,
+  "image": "assets/images/sang-hyun-lee.png",
   "roles": [],
   "source": "https://sites.google.com/view/jeonggyuhuh/people",
-  "sections": []
+  "sections": [],
+  "alumni_program": "Master",
+  "alumni_order": 35,
+  "incoming_term": "Spring 2027"
 }
