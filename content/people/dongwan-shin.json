@@ -16,6 +16,21 @@
       {
         "type": "heading",
         "level": 2,
+        "text": "Papers",
+        "html": "Papers"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          "A Computational Framework for Decision-Aligned Conditional Betas in Cost-Aware Portfolio Optimization, Dongwan Shin*, Hojin Ko, Seungwon Jeong*, Jeonggyu Huh, submitted"
+        ]
+      }
+    ],
+    [
+      {
+        "type": "heading",
+        "level": 2,
         "text": "Papers in Progress",
         "html": "Papers in Progress"
       },
@@ -23,7 +38,6 @@
         "type": "list",
         "ordered": false,
         "items": [
-          "A Computational Framework for Decision-Aligned Conditional Betas in Cost-Aware Portfolio Optimization",
           "Discounted Alpha: A Machine Learning Framework for Equity Valuation"
         ]
       }
