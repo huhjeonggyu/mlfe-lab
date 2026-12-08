@@ -43,7 +43,6 @@
         "ordered": false,
         "items": [
           "Scalable Pontryagin-Guided Adjoint-to-Control Recovery for Constrained Dynamic Portfolio Choice, Jeonggyu Huh*, Jaegi Jeon*, Hyeng-Keun Koo, Byung-Hwa Lim, under revision in Mathematical Finance  [<a href=\"https://arxiv.org/abs/2608.15667\">Paper</a>] [<a href=\"https://drive.google.com/file/d/1k5YcMDwhNu8MjhH78zEz7PbWYvdqzDng/view?usp=drive_link\">Slides</a>]",
-          "Neural policy iteration for non-homothetic portfolio optimization: residual accuracy and policy performance, Seungwon Jeong*, Jeonggyu Huh*, Yeoneung Kim*, under revision in Communications in Nonlinear Science and Numerical Simulation",
           "Differentiating Through Delay: Stochastic Control Without Full History Hessians, Seungwon Jeong*, Jihun Kim, Jeonggyu Huh",
           "Self-Consistent Adjoint Policy Iteration for Constrained Dynamic Portfolio Choice, Jeonggyu Huh*, Yeoneung Kim, Seungwon Jeong [<a href=\"https://arxiv.org/abs/2608.17808\">Link</a>]",
           "Computable Welfare Bounds for Constrained Dynamic Portfolio Choice, Seungwon Jeong*, Jeonggyu Huh*, Yeoneung Kim*"
@@ -92,6 +91,7 @@
         "ordered": false,
         "items": [
           "Beyond the Bellman Recursion: A Pontryagin-Guided Framework for Non-Exponential Discounting, Hojin Ko*, Jeonggyu Huh*, International Conference on Machine Learning (ICML), 2026 [<a href=\"https://arxiv.org/abs/2605.20996\">Link</a>]",
+          "Neural policy iteration for non-homothetic portfolio optimization: residual accuracy and policy performance, Seungwon Jeong*, Jeonggyu Huh*, Yeoneung Kim*, accepted for publication in Communications in Nonlinear Science and Numerical Simulation",
           "Learning Distributions for Continuous-Time Financial Models, Jeonggyu Huh*, Seung-Won Jeong*,  Computational Economics, 2026 [<a href=\"https://link.springer.com/article/10.1007/s10614-025-11044-6?utm_source=rct_congratemailt&amp;utm_medium=email&amp;utm_campaign=nonoa_20250705&amp;utm_content=10.1007%2Fs10614-025-11044-6\">Link</a>]",
           "Equity Premium Forecasting with Reliability-Screened Forward-Looking Signals, Jeonggyu Huh*,  Jaegi Jeon, Seung-Won Jeong*, PLOS One, 2026 [<a href=\"https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0341578\">Link</a>]",
           "DeepONet-Based Surrogate Modeling for Bond Option Pricing, Sang-Hyun Lee*, Jeonggyu Huh, Seungwon Jeong*, AIMS Mathematics, 2026 [<a href=\"https://www.aimspress.com/article/doi/10.3934/math.2026242\">Link</a>]"

@@ -21,6 +21,21 @@
       {
         "type": "heading",
         "level": 2,
+        "text": "Papers",
+        "html": "Papers"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          "Neural policy iteration for non-homothetic portfolio optimization: residual accuracy and policy performance, Seungwon Jeong*, Jeonggyu Huh*, Yeoneung Kim*, accepted for publication in Communications in Nonlinear Science and Numerical Simulation"
+        ]
+      }
+    ],
+    [
+      {
+        "type": "heading",
+        "level": 2,
         "text": "Papers in Progress",
         "html": "Papers in Progress"
       },
@@ -29,7 +44,6 @@
         "ordered": false,
         "items": [
           "MarketGANs: Multivariate Financial Time-Series Data Augmentation Using Generative Adversarial Networks, under revision in Financial Innovation",
-          "Neural policy iteration for non-homothetic portfolio optimization: residual accuracy and policy performance, under revision in Communications in Nonlinear Science and Numerical Simulation",
           "Forecast Origins and Information Value in Cross-Market Volatility Forecasting, under revision in AIMS Mathematics",
           "Differentiating Through Delay: Stochastic Control Without Full History Hessians, submitted",
           "Self-Consistent Adjoint Policy Iteration for Constrained Dynamic Portfolio Choice, submitted",
