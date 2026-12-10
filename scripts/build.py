@@ -120,9 +120,15 @@ def program_lines(p):
         notes.append(f'<small class="program-note incoming-term">Incoming in {e(term)}</small>')
     return "<br>".join([e(p["program"]), *notes])
 
+def member_email(p):
+    if not p.get('email'):
+        return ''
+    address = e(p['email'])
+    return f'<p class="person-program"><a href="mailto:{address}">{address}</a></p>'
+
 def person_card(p):
     pic=image(p['image'],p['name']) if p['image'] else '<div class="portrait-initial">'+e(''.join(w[0] for w in p['name'].split()[:2]))+'</div>'
-    return f'<article class="person-card"><a class="portrait" href="{route_person(p)}">{pic}</a><div class="person-summary"><h3><a href="{route_person(p)}">{e(p["name"])}</a></h3><p class="person-program">{program_lines(p)}</p>'+(''.join('<span class="role">'+e(r)+'</span>' for r in p['roles']))+'</div></article>'
+    return f'<article class="person-card"><a class="portrait" href="{route_person(p)}">{pic}</a><div class="person-summary"><h3><a href="{route_person(p)}">{e(p["name"])}</a></h3><p class="person-program">{program_lines(p)}</p>'+(''.join('<span class="role">'+e(r)+'</span>' for r in p['roles']))+member_email(p)+'</div></article>'
 def build_people():
     body=page_top('THE LAB','People','The people behind our research.')
     faculty_label='Faculty & postdoc' if any(p['group']=='Postdoctoral Researcher' for p in people) else 'Faculty'
@@ -151,6 +157,7 @@ def build_profiles():
         profile_header='<div class="profile-header">'+portrait+'<div class="profile-identity">'+identity+'</div></div>' if p['id']=='jeonggyu-huh' else portrait+identity
         body=f'<div class="container {profile_class}"><aside class="profile-aside">'+profile_header
         if p['id']=='jeonggyu-huh': body+='<p>Department of Mathematics<br>Sungkyunkwan University</p><p>Natural Science Building 1, #31313</p><a href="mailto:jghuh@skku.edu">jghuh@skku.edu</a><nav class="profile-links" aria-label="Principal investigator"><a href="talks.html">Talks ↗</a><a href="teaching.html">Teaching ↗</a><a href="publications.html">Publications ↗</a></nav>'
+        body+=member_email(p)
         body+='</aside><div class="prose profile-detail">'
         sections=pages['jeonggyu-huh']['sections'][1:] if p['id']=='jeonggyu-huh' else p['sections']
         body+=render_sections(sections,name,False)
