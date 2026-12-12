@@ -28,7 +28,7 @@
         "type": "list",
         "ordered": false,
         "items": [
-          "Neural policy iteration for non-homothetic portfolio optimization: residual accuracy and policy performance, Seungwon Jeong*, Jeonggyu Huh*, Yeoneung Kim*, accepted for publication in Communications in Nonlinear Science and Numerical Simulation, 2026+"
+          "Neural policy iteration for non-homothetic portfolio optimization: residual accuracy and policy performance, Seungwon Jeong*, Jeonggyu Huh*, Yeoneung Kim*, Communications in Nonlinear Science and Numerical Simulation, 2026+ [<a href=\"https://doi.org/10.1016/j.cnsns.2026.111114\">Link</a>]"
         ]
       }
     ],
