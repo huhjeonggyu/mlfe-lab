@@ -44,7 +44,8 @@
         "ordered": false,
         "items": [
           "High-Dimensional Portfolio Optimization with Transaction Costs via Neural Continuation Gradients",
-          "Deep Hedging through Bellman-Guided Direct Policy Optimization"
+          "Deep Hedging through Bellman-Guided Direct Policy Optimization",
+          "Optimal Capital Income Taxation in High Dimensions"
         ]
       }
     ],
