@@ -28,7 +28,8 @@
         "type": "list",
         "ordered": false,
         "items": [
-          "Neural policy iteration for non-homothetic portfolio optimization: residual accuracy and policy performance, Seungwon Jeong*, Jeonggyu Huh*, Yeoneung Kim*, Communications in Nonlinear Science and Numerical Simulation, 2026+ [<a href=\"https://doi.org/10.1016/j.cnsns.2026.111114\">Link</a>]"
+          "Neural policy iteration for non-homothetic portfolio optimization: residual accuracy and policy performance, Seungwon Jeong*, Jeonggyu Huh*, Yeoneung Kim*, Communications in Nonlinear Science and Numerical Simulation, 2026+ [<a href=\"https://doi.org/10.1016/j.cnsns.2026.111114\">Link</a>]",
+          "Forecast Origins and Information Value in Cross-Market Volatility Forecasting, Jaegi Jeon*, Jeonggyu Huh, Seungwon Jeong*, accepted for publication in AIMS Mathematics, 2026+"
         ]
       }
     ],
@@ -44,7 +45,6 @@
         "ordered": false,
         "items": [
           "MarketGANs: Multivariate Financial Time-Series Data Augmentation Using Generative Adversarial Networks, under revision in Financial Innovation",
-          "Forecast Origins and Information Value in Cross-Market Volatility Forecasting, under revision in AIMS Mathematics",
           "Differentiating Through Delay: Stochastic Control Without Full History Hessians, submitted",
           "Self-Consistent Adjoint Policy Iteration for Constrained Dynamic Portfolio Choice, submitted",
           "Computable Welfare Bounds for Constrained Dynamic Portfolio Choice, submitted"
