@@ -73,8 +73,10 @@ def shell(slug,title,body,active=None):
 def write(slug,title,body,active=None):
     generated.add(slug+'.html')
     (OUT/(slug+'.html')).write_text(shell(slug,title,body,active),encoding='utf-8')
-def image(src,alt,cls='',loading='lazy',position=''):
+def image(src,alt,cls='',loading='lazy',position='',contain=False):
     style=f' style="object-position: {e(position)}"' if position else ''
+    if contain:
+        style=' style="object-fit:contain;background:var(--pale)"'
     return f'<img src="{e(src)}" alt="{e(alt)}" class="{cls}"{style} loading="{loading}" decoding="async">'
 def render_block(b,context=''):
     t=b['type']
@@ -86,7 +88,10 @@ def render_block(b,context=''):
     if t=='list':
         tag='ol' if b.get('ordered') else 'ul'
         return '<'+tag+'>'+''.join('<li>'+s+'</li>' for s in b['items'])+'</'+tag+'>'
-    if t=='image': return '<figure><a href="'+e(b['src'])+'" aria-label="Open full-size image">'+image(b['src'],b.get('alt') or context)+'</a></figure>'
+    if t=='image':
+        layout = ' style="float:right;width:min(33%,180px);margin:0 0 1rem 1.5rem"' if b.get('portrait') else ''
+        link = '<a href="'+e(b['src'])+'" aria-label="Open full-size image">'
+        return f'<figure{layout}>'+link+image(b['src'],b.get('alt') or context)+'</a></figure>'
     if t=='embed': return '<p><a href="'+e(b['src'])+'">'+e(b.get('title','View embedded material'))+' ↗</a></p>'
     return ''
 def render_sections(sections,context='',skip_title=True):
@@ -101,8 +106,11 @@ def display_date(n):
     start=n['date'].replace('-','.')
     return start+' – '+n['end_date'].replace('-','.') if n.get('end_date') else start
 def news_card(n):
-    pic=next((b['src'] for sec in n['sections'] for b in sec if b['type']=='image'),'')
-    visual=image(pic,n['title'],position=n.get('thumbnail_position','')) if pic else '<div class="news-type">AQFC<span>2026</span></div>'
+    pic=next((b for sec in n['sections'] for b in sec if b['type']=='image'),None)
+    if pic:
+        visual=image(pic['src'],n['title'],position=n.get('thumbnail_position',''),contain=pic.get('portrait',False))
+    else:
+        visual='<div class="news-type">AQFC<span>2026</span></div>'
     return f'<article class="news-card"><a class="news-photo" href="news-{n["id"]}.html">{visual}</a><div class="news-meta"><time datetime="{n["date"]}">{display_date(n)}</time><span>{e(n["category"])}</span></div><h3><a href="news-{n["id"]}.html">{e(n["title"])}</a></h3><p>{n.get("subtitle_html") or e(n.get("subtitle",""))}</p></article>'
 def home():
     site=load('content/site.json')

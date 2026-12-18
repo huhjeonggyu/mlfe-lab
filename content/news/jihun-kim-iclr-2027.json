@@ -1,0 +1,42 @@
+{
+  "id": "jihun-kim-iclr-2027",
+  "date": "2026-12-18",
+  "title": "Jihun Kim’s Paper Accepted at ICLR 2027",
+  "category": "Conference",
+  "members": [
+    "seungwon-jeong",
+    "jeonggyu-huh"
+  ],
+  "source": "https://openreview.net/forum?id=uYjkZKvy5m",
+  "subtitle": "Kim, now at KAIST, carried out the work as an undergraduate researcher in SKKU’s Department of Mathematics.",
+  "sections": [
+    [
+      {
+        "type": "image",
+        "src": "assets/images/jihun-kim-iclr-2027.jpg",
+        "alt": "Jihun Kim",
+        "portrait": true
+      },
+      {
+        "type": "paragraph",
+        "text": "The International Conference on Learning Representations (ICLR), a leading conference in artificial intelligence and machine learning, has accepted “Differentiating Through Delay: Stochastic Control Without Full History Hessians” for its 2027 program.",
+        "html": "The International Conference on Learning Representations (ICLR), a leading conference in artificial intelligence and machine learning, has accepted “<a href=\"https://openreview.net/forum?id=uYjkZKvy5m\"><em>Differentiating Through Delay: Stochastic Control Without Full History Hessians</em></a>” for its 2027 program."
+      },
+      {
+        "type": "paragraph",
+        "text": "Jihun Kim coauthored the paper with Dr. Seungwon Jeong and Professor Jeonggyu Huh.",
+        "html": "<strong>Jihun Kim</strong> coauthored the paper with Dr. <strong>Seungwon Jeong</strong> and Professor <strong>Jeonggyu Huh</strong>."
+      },
+      {
+        "type": "paragraph",
+        "text": "In systems with time delays, the best action can depend on the history of the system. The team combined stochastic optimal control and deep learning to find control policies without computing the full matrix of second derivatives over that history. They established the mathematical basis for the method and tested its performance in numerical experiments.",
+        "html": "In systems with time delays, the best action can depend on the history of the system. The team combined stochastic optimal control and deep learning to find control policies without computing the full matrix of second derivatives over that history. They established the mathematical basis for the method and tested its performance in numerical experiments."
+      },
+      {
+        "type": "paragraph",
+        "text": "Congratulations to Jihun and his coauthors! 👏",
+        "html": "Congratulations to Jihun and his coauthors! 👏"
+      }
+    ]
+  ]
+}
