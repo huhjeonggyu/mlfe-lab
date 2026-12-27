@@ -28,8 +28,8 @@
         "type": "list",
         "ordered": false,
         "items": [
-          "Neural policy iteration for non-homothetic portfolio optimization: residual accuracy and policy performance, Seungwon Jeong*, Jeonggyu Huh*, Yeoneung Kim*, Communications in Nonlinear Science and Numerical Simulation, 2026+ [<a href=\"https://doi.org/10.1016/j.cnsns.2026.111114\">Link</a>]",
           "Forecast-origin dependence in cross-market volatility forecasting: Feasible information and sequential update value, Seungwon Jeong*, Jeonggyu Huh, Jaegi Jeon*, AIMS Mathematics, 2026 [<a href=\"https://www.aimspress.com/article/id/6b2e44c4ba35de04f3e8abeb\">Link</a>]",
+          "Neural policy iteration for non-homothetic portfolio optimization: residual accuracy and policy performance, Seungwon Jeong*, Jeonggyu Huh*, Yeoneung Kim*, Communications in Nonlinear Science and Numerical Simulation, 2026+ [<a href=\"https://doi.org/10.1016/j.cnsns.2026.111114\">Link</a>]",
           "Differentiating Through Delay: Stochastic Control Without Full History Hessians, Seungwon Jeong*, Jihun Kim, Jeonggyu Huh, accepted at the International Conference on Learning Representations (ICLR), 2026+ [<a href=\"https://openreview.net/forum?id=uYjkZKvy5m\">Link</a>]"
         ]
       }
